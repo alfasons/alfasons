@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3500&pause=800&color=4F8CC9&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Kipchirchir+Kibet+%E2%80%94+%22Ai%22;Senior+Full+Stack+Developer;Laravel+%2B+React+%2B+Inertia.js+specialist;Building+SaaS+for+the+Kenyan+market" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3500&pause=800&color=4F8CC9&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Kipchirchir+Kibet;Senior+Full+Stack+Developer;Laravel+%2B+React+%2B+Inertia.js+specialist;Multi-tenant+SaaS%2C+LMS%2C+HRM+and+payments" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -12,8 +12,8 @@
   <a href="mailto:kibet780@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="tel:+254705595011">
-    <img src="https://img.shields.io/badge/+254%20705%20595%20011-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
+  <a href="https://wa.me/254705595011">
+    <img src="https://img.shields.io/badge/+254%20705%20595%20011-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
 </p>
 
@@ -29,11 +29,12 @@
 
 I'm a **Senior Full Stack Developer** based in Nairobi, Kenya, with **7+ years** shipping production software for clients across Africa, Europe, and North America. I architect and build multi-tenant SaaS platforms, ERPs, LMS systems, and payroll/HRM solutions — with deep specialization in the **Laravel + React + Inertia.js** stack.
 
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="14" /> &nbsp;Currently building **LearningCore LMS** — a multi-tenant SaaS platform on Laravel 12 + React 19
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="14" /> &nbsp;Head of IT at **TFALearning** — leading hybrid-cloud cost optimization initiatives
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="14" /> &nbsp;Building a multi-tenant **LMS** on Laravel 12 + React 19
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="14" /> &nbsp;Head of IT at **TFA Learning** — leading its school operations, assessment, LMS, CRM and HRM platforms
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="14" /> &nbsp;Senior Software Engineer at **Specicode Solutions**
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="14" /> &nbsp;Operating client work under the **Paycore Limited** brand
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="14" /> &nbsp;Deep expertise in **Kenyan statutory compliance** — PAYE, NSSF, SHIF, Housing Levy, KRA P9
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="14" /> &nbsp;**Top Rated on Upwork** — 100% Job Success Score, 59+ completed projects
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="14" /> &nbsp;Payment integrations (Stripe, PayPal, M-Pesa Daraja, KCB Buni) and **Kenyan statutory compliance** (PAYE, NSSF, SHIF, Housing Levy, eTIMS)
 
 ---
 
@@ -111,11 +112,8 @@ I'm a **Senior Full Stack Developer** based in Nairobi, Kenya, with **7+ years**
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">LearningCore LMS</h3>
+      <h3 align="center">LMS</h3>
       <div align="center">
-        <a href="#" target="_blank">
-          <img src="https://via.placeholder.com/600x300/0F172A/4F8CC9?text=LearningCore+LMS" width="100%" alt="LearningCore LMS" />
-        </a>
         <p>
           <img src="https://img.shields.io/badge/Laravel%2012-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
           <img src="https://img.shields.io/badge/React%2019-61DAFB?style=flat-square&logo=react&logoColor=black" />
@@ -128,11 +126,8 @@ I'm a **Senior Full Stack Developer** based in Nairobi, Kenya, with **7+ years**
       </div>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">Citizen Observatory Platform</h3>
+      <h3 align="center"><a href="https://observatory.this-ability.org">Citizen Observatory Platform</a></h3>
       <div align="center">
-        <a href="https://observatory.this-ability.org" target="_blank">
-          <img src="https://via.placeholder.com/600x300/0F172A/14A800?text=Citizen+Observatory" width="100%" alt="Citizen Observatory" />
-        </a>
         <p>
           <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
           <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
@@ -140,7 +135,7 @@ I'm a **Senior Full Stack Developer** based in Nairobi, Kenya, with **7+ years**
           <img src="https://img.shields.io/badge/i18n-EA4335?style=flat-square" />
         </p>
         <p align="left">
-          Civic-tech platform for This Ability Trust featuring Google Translate integration, accessibility menu controls, and inclusive UI patterns. Deployed on Hostinger LiteSpeed.
+          Frontend for This Ability Trust's county-level case tracking platform in Kenya, built with React, Inertia.js and Laravel, with translation, accessibility controls and inclusive UI patterns.
         </p>
       </div>
     </td>
@@ -149,9 +144,6 @@ I'm a **Senior Full Stack Developer** based in Nairobi, Kenya, with **7+ years**
     <td width="50%" valign="top">
       <h3 align="center">Kenyan HRM &amp; Payroll</h3>
       <div align="center">
-        <a href="#" target="_blank">
-          <img src="https://via.placeholder.com/600x300/0F172A/FF2D20?text=HRM+%26+Payroll" width="100%" alt="HRM" />
-        </a>
         <p>
           <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
           <img src="https://img.shields.io/badge/PAYE-000000?style=flat-square" />
@@ -159,16 +151,13 @@ I'm a **Senior Full Stack Developer** based in Nairobi, Kenya, with **7+ years**
           <img src="https://img.shields.io/badge/SHIF%20%2B%20Housing%20Levy-14A800?style=flat-square" />
         </p>
         <p align="left">
-          Full statutory compliance for the Kenyan market — tiered NSSF (Feb 2025), SHIF at 2.75%, Housing Levy at 1.5%, P9 form generation, and correct deduction sequencing.
+          Full statutory compliance for the Kenyan market — PAYE, tiered NSSF, SHIF, Housing Levy, P9 form generation, and correct deduction sequencing.
         </p>
       </div>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">Paycore SaaS Suite</h3>
+      <h3 align="center">Quotation &amp; Invoicing SaaS</h3>
       <div align="center">
-        <a href="#" target="_blank">
-          <img src="https://via.placeholder.com/600x300/0F172A/9553E9?text=Paycore+SaaS" width="100%" alt="Paycore" />
-        </a>
         <p>
           <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
           <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
@@ -176,14 +165,12 @@ I'm a **Senior Full Stack Developer** based in Nairobi, Kenya, with **7+ years**
           <img src="https://img.shields.io/badge/PDF%20Generation-EA4335?style=flat-square" />
         </p>
         <p align="left">
-          Multi-tenant quotation &amp; invoicing platform with dynamic templates, branded PDF generation, tax rate management, audit logging, and permission-based routing.
+          Multi-tenant platform with dynamic templates, branded PDF generation, tax rate management, audit logging, and permission-based routing.
         </p>
       </div>
     </td>
   </tr>
 </table>
-
-> **Tip:** Replace the `via.placeholder.com` URLs with real screenshots. Upload images to a repo (e.g. `alfasons/alfasons/assets/`) and reference them as `https://raw.githubusercontent.com/alfasons/alfasons/main/assets/your-image.png`.
 
 ---
 
@@ -195,7 +182,7 @@ I'm a **Senior Full Stack Developer** based in Nairobi, Kenya, with **7+ years**
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alfasons&theme=tokyonight&hide_border=true" alt="Streak Stats" />
+  <img src="https://streak-stats.demolab.com/?user=alfasons&theme=tokyonight&hide_border=true" alt="Streak Stats" />
 </p>
 
 <p align="center">
@@ -222,7 +209,7 @@ I'm a **Senior Full Stack Developer** based in Nairobi, Kenya, with **7+ years**
 
 **Domain Expertise**
 - Kenyan statutory compliance (PAYE, NSSF, SHIF, Housing Levy)
-- Payment gateway integrations (Stripe, PayPal, M-Pesa)
+- Payment integrations (Stripe, PayPal, M-Pesa Daraja, KCB Buni)
 - AWS infrastructure + hybrid-cloud cost optimization
 - LMS, ERP, HRM, and CRM domain modeling
 - Linux & Windows server administration
