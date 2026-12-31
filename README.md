@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-  <img src="assets/header-light.svg" width="100%" alt="Kipchirchir Kibet, Senior Full Stack Developer. 7+ years shipping software, 59+ Upwork projects completed, 100% Upwork Job Success Score." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <img src="assets/banner-light.svg" width="100%" alt="Kipchirchir Kibet, Senior Full Stack Developer. 7+ years shipping software, 60+ Upwork projects completed, 100% Job Success, Top Rated on Upwork." />
 </picture>
 
 <p align="center">
@@ -10,7 +10,7 @@
 I design and build multi-tenant SaaS platforms, learning systems, payroll software and payment integrations for clients worldwide. My main stack is **Laravel, React and Inertia.js**.
 
 - **Head of IT at TFA Learning**, leading its school operations, assessment, LMS, CRM and HRM platforms
-- **Top Rated on Upwork**, with a 100% Job Success Score and 59+ completed projects
+- **Top Rated on Upwork**, with a 100% Job Success Score and 60+ completed projects
 - **Payment integration experience** with Stripe, PayPal, M-Pesa Daraja and KCB Buni
 - **Available now** for freelance contracts, consulting and long-term partnerships
 
